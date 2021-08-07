@@ -1,0 +1,29 @@
+## 凭证存储
+
+参考：
+
+- [在 Git 中缓存 GitHub 凭据 - GitHub Docs](https://docs.github.com/cn/github/getting-started-with-github/getting-started-with-git/caching-your-github-credentials-in-git)
+- [Git - 凭证存储](https://git-scm.com/book/zh/v2/Git-%E5%B7%A5%E5%85%B7-%E5%87%AD%E8%AF%81%E5%AD%98%E5%82%A8)
+
+> 凭证存储可以存储针对 HTTPS 协议的认证。
+
+查看配置
+
+```
+git config credential.helper
+```
+
+针对 Linux 可使用以下几种配置：
+
+- 默认未设置，每一次连接都会询问你的用户名和密码
+- `cache` 将凭证存放在内存中
+- `store` 将凭证存放在磁盘中（默认为 `~/.git-credentials`）
+
+示例
+
+```
+git config --global credential.helper cache
+git config --global credential.helper 'cache --timeout=3600'
+git config --global credential.helper store
+git config --global credential.helper 'store --file ~/.my-credentials'
+```

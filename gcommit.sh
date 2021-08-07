@@ -1,0 +1,7 @@
+#!/bin/bash
+
+: > Home.md
+for i in $(find -name "[^_]*.md" | sed -r 's/\.\/(.*)\.md$/\1/'); do
+    if [[ $i == 'Home' ]]; then continue; fi
+    echo - [[$i]] >> Home.md
+done
