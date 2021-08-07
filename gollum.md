@@ -1,4 +1,8 @@
-# gollum
+## 本地编辑
+
+```
+git config https://github.com/pysense/pysense.github.io.wiki.git
+```
 
 ## 本地预览
 
@@ -13,3 +17,5 @@ docker pull gollumwiki/gollum
 ```
 docker run --rm --name gollum -d -v /data/gollum:/wiki -p 4567:4567 gollumwiki/gollum:latest
 ```
+
+## 强制提交
