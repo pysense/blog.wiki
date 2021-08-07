@@ -1,7 +1,7 @@
 ## 本地编辑
 
 ```
-git config https://github.com/pysense/pysense.github.io.wiki.git
+git clone https://github.com/pysense/pysense.github.io.wiki.git
 ```
 
 ## 本地预览
@@ -19,3 +19,13 @@ docker run --rm --name gollum -d -v /data/gollum:/wiki -p 4567:4567 gollumwiki/g
 ```
 
 ## 强制提交
+
+```
+rm -fr .git
+git init
+git add -A
+git commit -m "init"
+git config credential.helper cache
+git remote add origin https://github.com/pysense/pysense.github.io.wiki.git
+git push -u origin master --force
+```
