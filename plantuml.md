@@ -16,7 +16,7 @@
 
 ```puml
 @startuml
-scale 180*90
+scale 180*180
 Bob->Alice : hello
 @enduml
 ```
