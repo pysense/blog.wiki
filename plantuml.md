@@ -4,8 +4,9 @@ PlantUML 是一个开源项目，支持快速绘制 UML 图形，同时还支持
 
 ## 在线编辑器
 
-- [Online Plant UML Editor](http://sujoyu.github.io/plantuml-previewer/) 支持快捷键提交变更，支持历史记录
+- [Online Plant UML Editor](http://sujoyu.github.io/plantuml-previewer/) 支持快捷键提交，支持历史记录
 - [PlantText UML Editor](https://www.planttext.com/) 包含大量示例
+- [PlantUML Editor](https://plantuml-editor.kkeisuke.com/) 功能全面，同样支持快捷键提交，包含部分示例
 
 ## Tips
 
