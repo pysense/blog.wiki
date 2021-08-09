@@ -4,6 +4,7 @@ PlantUML 是一个开源项目，支持快速绘制 UML 图形，同时还支持
 
 ## 在线编辑器
 
+- [PlantUML Web Server](http://www.plantuml.com/plantuml/uml/SyfFKj2rKt3CoKnELR1Io4ZDoSa70000) 官方提供
 - [Online Plant UML Editor](http://sujoyu.github.io/plantuml-previewer/) 支持快捷键提交，支持历史记录
 - [PlantText UML Editor](https://www.planttext.com/) 包含大量示例
 - [PlantUML Editor](https://plantuml-editor.kkeisuke.com/) 功能全面，同样支持快捷键提交，包含部分示例
@@ -14,7 +15,7 @@ PlantUML 是一个开源项目，支持快速绘制 UML 图形，同时还支持
 
 参考：[1. Use Images in Diagrams — The Hitchhiker's Guide to PlantUML documentation](https://crashedmind.github.io/PlantUMLHitchhikersGuide/PlantUMLSpriteLibraries/plantuml_sprites.html#add-images-to-a-diagram)
 
-```
+```puml
 note right
 * image x0.5 : <img:http://plantuml.com/logo3.png{scale=0.5}>
 ----
