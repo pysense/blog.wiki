@@ -1,1 +1,1 @@
-Back to [[Home]]
+Go to [[Home]] | [[Index]]
