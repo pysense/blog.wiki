@@ -1,6 +1,6 @@
 - [[docker]]
 - [[git]]
 - [[gollum]]
-- [[i]]
+- [[Index]]
 - [[plantuml]]
 - [[wsl]]
