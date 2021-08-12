@@ -1,6 +1,32 @@
 # docker
 
-安装：[Install Docker Desktop on Windows | Docker Documentation](https://docs.docker.com/docker-for-windows/install/)
+## 安装 Docker
+
+### on Windows
+
+参考：[Install Docker Desktop on Windows | Docker Documentation](https://docs.docker.com/docker-for-windows/install/)
+
+### on CentOS
+
+参考：[Install Docker Engine on CentOS | Docker Documentation](https://docs.docker.com/engine/install/centos/)
+
+```bash
+yum install -y yum-utils device-mapper-persistent-data lvm2
+yum-config-manager --add-repo https://download.docker.com/linux/centos/docker-ce.repo
+yum install -y docker-ce
+```
+
+启动服务
+
+```bash
+systemctl start docker
+```
+
+测试
+
+```bash
+docker run hello-world
+```
 
 ## 更改镜像源
 
@@ -12,7 +38,7 @@
 - https://hub-mirror.c.163.com/
 - https://mirror.baidubce.com
 
-有三种方法
+有三种方法，直接看第三个。
 
 1）修改服务启动文件（不推荐）
 
