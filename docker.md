@@ -33,7 +33,7 @@ docker run hello-world
 
 更改 Docker Hub 镜像（参考下文）
 
-```
+```bash
 cat > /etc/docker/daemon.json << EOF
 {
     "registry-mirrors": [
@@ -131,6 +131,12 @@ systemctl restart docker
 
 ```bash
 docker info | grep -iA1 "Registry Mirrors"
+```
+
+4）直接在命令行中指定 Docker Hub 仓库地址
+
+```bash
+docker pull docker.mirrors.ustc.edu.cn/library/logstash
 ```
 
 ## 卸载 Docker
