@@ -1,7 +1,7 @@
 ## 本地编辑
 
 ```
-git clone https://github.com/pysense/pysense.github.io.wiki.git
+git clone https://github.com/pysense/blog.wiki.git
 ```
 
 ## 本地预览
@@ -26,6 +26,6 @@ git init
 git add -A
 git commit -m "init"
 git config credential.helper cache
-git remote add origin https://github.com/pysense/pysense.github.io.wiki.git
+git remote add origin https://github.com/pysense/blog.wiki.git
 git push -u origin master --force
 ```
