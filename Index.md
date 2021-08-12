@@ -1,3 +1,4 @@
+- [[centos]]
 - [[docker]]
 - [[git]]
 - [[gollum]]
