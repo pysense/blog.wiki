@@ -3,4 +3,6 @@
 - [[git]]
 - [[gollum]]
 - [[plantuml]]
+- [[ubuntu]]
+- [[windows]]
 - [[wsl]]
