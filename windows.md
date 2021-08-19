@@ -18,7 +18,7 @@ slmgr /skms kms.tencentyun.com:1688
 slmgr /ato
 ```
 
-腾讯云参考脚本
+腾讯云参考脚本：http://mirrors.tencentyun.com/install/windows/activate-win.bat
 
 ```bat
 @echo off
