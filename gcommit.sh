@@ -1,9 +1,7 @@
 #!/bin/bash
 
 : > Index.md
-for i in $(find -name "[^_]*.md" | sed -r 's/\.\/(.*)\.md$/\1/'); do
-    if [[ $i == 'Home' ]]; then continue; fi
-    if [[ $i == 'Index' ]]; then continue; fi
+for i in $(find -name "[a-z]*.md" | sed -r 's/\.\/(.*)\.md$/\1/'); do
     echo - [[$i]] >> Index.md
 done
 
