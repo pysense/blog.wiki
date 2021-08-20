@@ -1,4 +1,25 @@
-## 凭证存储
+## git 中文显示问题的处理方法
+
+参考：[git log 无法正常显示中文,怎么解决? - 知乎](https://www.zhihu.com/question/57162172/answer/547538054)
+
+```
+# linux
+git config --global core.quotepath false # for "git status"
+git config --global i18n.commitEncoding utf-8
+git config --global i18n.logOutputEncoding utf-8
+
+# windows
+set LESSCHARSET=utf-8 # for "git diff"
+git config --global core.quotepath false # for "git status"
+
+# 以下两个可以默认不设置，如果设置需要配合设置 LESSCHARSET 变量，并且值全部为 utf-8
+git config --global i18n.commitEncoding utf-8 # for "git log"
+git config --global i18n.logOutputEncoding utf-8 # for "git log", set LESSCHARSET=utf-8
+
+git config --global gui.encoding utf-8 # for gitk
+```
+
+## git 设置 HTTPS 协议认证
 
 参考：
 
