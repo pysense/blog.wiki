@@ -1,6 +1,9 @@
 ## 安装 WSL
 
-参考：[Install WSL on Windows 10 | Microsoft Docs](https://docs.microsoft.com/en-us/windows/wsl/install-win10)
+参考：
+
+- [Install WSL on Windows 10 | Microsoft Docs](https://docs.microsoft.com/en-us/windows/wsl/install-win10)
+- [下载 Windows 10 虚拟机](https://developer.microsoft.com/en-us/windows/downloads/virtual-machines/) 微软提供的带有 WSL 的 Win10 虚拟机
 
 首先执行 `winver` 确认系统版本是否支持安装 WSL2，对于 x64 系统：
 

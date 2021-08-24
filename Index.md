@@ -3,6 +3,8 @@
 - [[git]]
 - [[gollum]]
 - [[plantuml]]
+- [[scoop]]
 - [[ubuntu]]
+- [[vscode]]
 - [[windows]]
 - [[wsl]]

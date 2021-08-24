@@ -3,6 +3,7 @@
 - [[Windows | windows]]
 - [[CentOS | centos]]
 - [[Ubuntu | ubuntu]]
+- [[MacOS | macos]]
 
 ## 应用
 
@@ -12,6 +13,8 @@
 
 ## 工具
 
+- [[Scoop | scoop]]
+- [[VSCode | vscode]]
 - [[PlantUML | plantuml]]
 
 ## 其他
