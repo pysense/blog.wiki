@@ -5,4 +5,4 @@ for i in $(find -name "[a-z]*.md" | sed -r 's/\.\/(.*)\.md$/\1/'); do
     echo - [[$i]] >> Index.md
 done
 
-git add -A && git commit -m "$(date +"%Y/%M/%d") Update" && git push
+git add -A && git commit -m "$(date +"%Y/%m/%d") Update" && git push
