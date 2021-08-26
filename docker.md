@@ -78,7 +78,7 @@ systemctl restart docker
 - 七牛 https://reg-mirror.qiniu.com
 - 百度 https://mirror.baidubce.com
 
-有三种方法，直接看第三个。
+列举四种方法，推荐直接看第三个。
 
 1）修改服务启动文件（不推荐）
 

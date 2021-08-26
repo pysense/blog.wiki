@@ -4,6 +4,8 @@
 - [[gollum]]
 - [[plantuml]]
 - [[scoop]]
+- [[shadowsocks]]
+- [[ssh]]
 - [[ubuntu]]
 - [[vscode]]
 - [[windows]]
