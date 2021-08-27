@@ -46,3 +46,11 @@ git config credential.helper
 git config --global credential.helper store
 git config --global credential.helper 'store --file ~/.my-credentials'
 ```
+
+## Tips
+
+Git 不会跟踪空目录，可以在空目录下递归创建 `.gitkeep` 文件。
+
+```
+find . -type d -empty -not -path "./.git/*" -exec touch {}/.gitkeep \;
+```

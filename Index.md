@@ -6,6 +6,7 @@
 - [[scoop]]
 - [[shadowsocks]]
 - [[ssh]]
+- [[test/obsidian]]
 - [[ubuntu]]
 - [[vscode]]
 - [[windows]]
