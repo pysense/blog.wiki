@@ -16,7 +16,7 @@ PasswordAuthentication no
 # 禁用基于 GSSAPI 的验证方式
 GSSAPIAuthentication no
 
-# 公钥登陆的相关配置
+# 公钥登陆的相关配置（此为默认设置）
 RSAAuthentication yes
 PubkeyAuthentication yes
 AuthorizedKeysFile .ssh/authorized_keys

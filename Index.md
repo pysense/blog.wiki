@@ -5,6 +5,7 @@
 - [[markdown]]
 - [[obsidian]]
 - [[plantuml]]
+- [[pyenv]]
 - [[scoop]]
 - [[shadowsocks]]
 - [[ssh]]
