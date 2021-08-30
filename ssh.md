@@ -36,9 +36,14 @@ ClientAliveCountMax 3
 
 ### 客户端设置
 
+优先使用 `ServerAliveInterval`，它在 SSH 层上运行，数据经过加密后发送，这种方式相比 `TCPKeepAlive` 工作在 TCP 层上，发送空的 TCP ACK 数据包更稳定，因为后者可能因为防火墙的配置而忽略这些数据包。
+
 ```
 TCPKeepAlive yes
+# 每 300 秒发送一次 keepalive 消息
 ServerAliveInterval 300
+
+ServerAliveCountMax 5
 ```
 
 ## 禁用 GSSAPIAuthentication
