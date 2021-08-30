@@ -4,6 +4,7 @@
 - [[gollum]]
 - [[markdown]]
 - [[obsidian]]
+- [[pip]]
 - [[plantuml]]
 - [[pyenv]]
 - [[scoop]]
