@@ -54,3 +54,22 @@ Git 不会跟踪空目录，可以在空目录下递归创建 `.gitkeep` 文件�
 ```
 find . -type d -empty -not -path "./.git/*" -exec touch {}/.gitkeep \;
 ```
+
+git clean 删除不在追踪状态的文件
+
+```
+git clean -n # 查看将被删除的文件，指定 -d 参数时将同时查看将被删除的文件夹
+git clean -f # clean.requireForce 默认为 true，因此需要指定 -f 参数才能执行删除操作
+git clean -i # 交互式提示将删除的文件，如需执行删除操作，-f 或者 -i 必须指定一项
+git clean -d # 指定 -d 将同时删除文件夹
+git clean -X # 大写的 X 指示删除时读取 .gitignore 文件，并仅删除该文件中忽略的文件
+git clean -x # 小写的 x 指示删除时读取 .gitignore 文件，同时删除该文件中忽略的文件及不在跟踪状态的文件
+
+# 组合使用
+git clean -nd # 查看将被删除的文件、文件夹（不包含 .gitignore 文件中的文件名）
+git clean -df # 同时删除不在跟踪状态的文件、文件夹
+```
+
+git reset vs. git checkout 回退操作
+
+参考：[git的reset和checkout的区别 - SegmentFault 思否](https://segmentfault.com/a/1190000006185954)
