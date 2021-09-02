@@ -24,7 +24,7 @@ pip3 install shadowsocks
 }
 ```
 
-启动服务
+启动服务（默认日志文件：`/var/log/shadowsocks.log`）
 
 ```
 ssserver -c /etc/shadowsocks.json -d start

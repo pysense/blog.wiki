@@ -78,3 +78,23 @@ WinSCP 设置在站点【高级】-【SSH】-【验证】，取消勾选【尝�
 ## Tips
 
 - `sshd -T` 检查配置文件的有效性，将有效配置输出到 stdout 然后退出
+
+### SSH 登录日志中的 RSA SHA256 对应的信息是什么意思
+
+参考：[ssh - What is the SHA256 that comes on the sshd entry in auth.log? - Server Fault](https://serverfault.com/questions/888281/what-is-the-sha256-that-comes-on-the-sshd-entry-in-auth-log)
+
+```
+Accepted publickey for root from xxx.xxx.xxx.xxx port xxxx ssh2: RSA SHA256:JnYX2DEP2kgMNKMwY...
+```
+
+这个是 RSA 公钥的 SHA256 值，用于验证登录会话，可以用以下方法验证：
+
+```
+ssh-keygen -lf ~/.ssh/id_rsa.pub
+```
+
+或者
+
+```
+cat ~/.ssh/id_rsa.pub | awk '{print$2}' | base64 -d | sha256sum | awk '{print$1}' | xxd -r -p | base64
+```

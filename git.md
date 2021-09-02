@@ -73,3 +73,10 @@ git clean -df # 同时删除不在跟踪状态的文件、文件夹
 git reset vs. git checkout 回退操作
 
 参考：[git的reset和checkout的区别 - SegmentFault 思否](https://segmentfault.com/a/1190000006185954)
+
+丢弃本地修改（HEAD 指向的分支 commit 覆盖 index 及 working directory）
+
+```
+git checkout -f
+git reset --hard
+```
