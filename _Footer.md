@@ -1,1 +1,1 @@
-Go to [[Home]] | [[Index]]
+Go to [[Home]] | [[Index]] | [[Recent]]

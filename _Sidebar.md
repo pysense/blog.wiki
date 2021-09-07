@@ -1,2 +1,3 @@
 - [[Home]]
 - [[Index]]
+- [[Recent]]
