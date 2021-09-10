@@ -4,7 +4,7 @@ PlantUML 是一个开源项目，使用简单易读的文本描述来绘制 UML 
 
 相关链接
 
-- [https://plantuml.com/zh/creole](https://plantuml.com/zh/creole) Creole 轻量级标记语法用于格式文本，所有的图行都支持该语法
+- [https://plantuml.com/zh/creole](https://plantuml.com/zh/creole) Creole 轻量级标记语法用于格式文本，所有的图形都支持该语法
 - [Choosing colors](https://plantuml.com/zh/color)
 - [https://plantuml.com/zh/skinparam](https://plantuml.com/zh/skinparam) `skinparam` 命令用来改变绘图的颜色和字体
 

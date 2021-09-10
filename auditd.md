@@ -1,3 +1,7 @@
+## 参考
+
+- [第 5 章 系统审核 Red Hat Enterprise Linux 7 | Red Hat Customer Portal](https://access.redhat.com/documentation/zh-cn/red_hat_enterprise_linux/7/html/security_guide/chap-system_auditing)
+
 ## Tips
 
 - 重启 auditd 服务需要使用 `service auditd restart`
