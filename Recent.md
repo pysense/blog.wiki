@@ -1,5 +1,5 @@
-- [[git]]
+- [[auditd]]
 - [[Linux日志文件]]
 - [[plantuml]]
-- [[shadowsocks]]
-- [[ssh]]
+- [[tmux]]
+- [[云主机配置]]

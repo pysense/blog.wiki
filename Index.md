@@ -1,3 +1,4 @@
+- [[auditd]]
 - [[centos]]
 - [[docker]]
 - [[git]]
@@ -10,6 +11,7 @@
 - [[scoop]]
 - [[shadowsocks]]
 - [[ssh]]
+- [[tmux]]
 - [[ubuntu]]
 - [[vscode]]
 - [[windows]]
