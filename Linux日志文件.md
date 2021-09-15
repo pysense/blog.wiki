@@ -32,6 +32,56 @@ lastb -f /var/log/btmp-20210902
 utmpdump /var/run/utmp
 ```
 
+关于 `/var/log/secure` 日志文件的 SSH 日志解读
+
+通过密钥登录成功
+
+```
+# 开启 DEBUG 模式
+Sep 15 23:21:02 VM-16-16-centos sshd[32140]: Connection from x.x.x.x port 56033 on y.y.y.y port 22
+
+Sep 15 23:21:02 VM-16-16-centos sshd[32140]: Accepted publickey for root from x.x.x.x port 56033 ssh2: RSA SHA256:JnYX2DEP2kgMNKMwYpRnYnSyBITERF0hPXZtuz6MRh4
+Sep 15 23:21:02 VM-16-16-centos sshd[32140]: pam_unix(sshd:session): session opened for user root by (uid=0)
+Sep 15 23:21:02 VM-16-16-centos sshd[32140]: Starting session: shell on pts/6 for root from x.x.x.x port 56033 id 0
+```
+
+已登录用户主动登出
+
+```
+Sep 15 23:16:56 VM-16-16-centos sshd[24040]: Received disconnect from x.x.x.x port 56157:11: disconnected by user
+Sep 15 23:16:56 VM-16-16-centos sshd[24040]: Disconnected from x.x.x.x port 56157
+Sep 15 23:16:56 VM-16-16-centos sshd[24040]: pam_unix(sshd:session): session closed for user root
+```
+
+一些登录失败的日志
+
+```
+Sep 15 23:29:52 VM-16-16-centos sshd[823]: Connection closed by 112.20.179.152 port 49704 [preauth]
+```
+
+上面的日志通过 `journalctl -u sshd` 及 `lastb` 查看不到，但可以通过 `aureport -l --failed` 查看到，目前不知道如何单独产生一条日志的。
+
+虽然 `ssh-keyscan` 能产生这样的日志（仅获取主机密钥并断开连接），但测试过程中通常是出现连续的 3 条日志记录，与上面单独一条记录不符合。
+另外 https://sshcheck.com/ 也能产生类似的日志。
+
+```
+Sep 15 23:30:41 VM-16-16-centos sshd[869]: Received disconnect from 104.248.253.192 port 40248:11: Bye Bye [preauth]
+Sep 15 23:30:41 VM-16-16-centos sshd[869]: Disconnected from 104.248.253.192 port 40248 [preauth]
+```
+
+```
+Sep 15 23:31:01 VM-16-16-centos sshd[888]: Invalid user warehouse from 103.102.153.143 port 33590
+Sep 15 23:31:01 VM-16-16-centos sshd[888]: input_userauth_request: invalid user warehouse [preauth]
+Sep 15 23:31:01 VM-16-16-centos sshd[888]: Received disconnect from 103.102.153.143 port 33590:11: Bye Bye [preauth]
+Sep 15 23:31:01 VM-16-16-centos sshd[888]: Disconnected from 103.102.153.143 port 33590 [preauth]
+```
+
+```
+Sep 15 23:46:20 VM-16-16-centos sshd[5925]: refused connect from 104.248.253.192 (104.248.253.192)
+```
+
+上面的日志是由于登录 IP 被添加到 `/etc/hosts.deny`
+
 ### 统计登录信息
 
 如果启用 auditd 服务，优先读取 auditd 日志，其次 journalctl，再次 wtmp/btmp（虽然可能存在被篡改但读取更方便），最后 secure（也可能被篡改但信息比较丰富）。
@@ -63,6 +113,19 @@ aureport -l | awk '$8~/no/{print$5}' | sort | uniq -c | sort -rn
 journalctl -u sshd |\
 awk '/sshd/{if(/Connection closed/){print$9}else if(/Invalid user/){print$10}}' |\
 sort | uniq -c | sort -rn
+
+journalctl | grep sshd |\
+awk '/sshd/{if(/Connection closed/){print$9}else if(/Invalid user/){print$10}else if(/refused connect/){print$9}}' |\
+sort | uniq -c | sort -rn
+```
+
+注意：`journalctl -u sshd` 可能会缺少部分日志，例如部分情况下 `sshd[3019]: Connection closed by x.x.x.x port 39340 [preauth]` 并不会打印出来，所以建议使用 `journalctl | grep sshd`
+
+产生 `sshd[3019]: Connection closed by x.x.x.x port 39340 [preauth]` 日志的原因可能是<s>设置了 `PasswordAuthentication no`（并不是）</s>，当开启 `LogLevel DEBUG` 设置后完整的日志如下：
+
+```
+sshd[3018]: Connection from x.x.x.x port 55018 on y.y.y.y port 22
+sshd[3019]: Connection closed by x.x.x.x port 39340 [preauth]
 ```
 
 #### 读取 wtmp/btmp 文件
