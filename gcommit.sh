@@ -8,9 +8,10 @@ done
 
 # 更新 Recent.md
 > Recent.md
-for i in $(find ! -path "./.*" ! -path "./vx*json" \
+# $() 前后加引号可防止文件名中包含空格时被断开
+for i in "$(find ! -path "./.*" ! -path "./vx*json" \
     -type f -name "*.md" ! -name "Index.md" ! -name "Recent.md" ! -name "_*.md" \
-    -mtime -7 | sed -r 's#.*/(.*)\.md$#\1#'); do
+    -mtime -7 | sed -r 's#.*/(.*)\.md$#\1#')"; do
     echo "- [[$i]]" >> Recent.md
 done
 
