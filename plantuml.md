@@ -69,6 +69,12 @@ B --> A : I'm fine
 {start} <-> {end} : 描述
 ```
 
+### 设置缺省字体大小
+
+```puml
+skinparam DefaultFontSize 18
+```
+
 ### 在代码中插入缩放的图片
 
 参考：[1. Use Images in Diagrams — The Hitchhiker's Guide to PlantUML documentation](https://crashedmind.github.io/PlantUMLHitchhikersGuide/PlantUMLSpriteLibraries/plantuml_sprites.html#add-images-to-a-diagram)
