@@ -55,7 +55,7 @@ chrome://extensions/configureCommands 配置键盘快捷键
 
 - [Auto Copy - Chrome 网上应用店](https://chrome.google.com/webstore/detail/auto-copy/bijpdibkloghppkbmhcklkogpjaenfkg)
 
-![](_v_images/20200726090527194_28947.png =999x)
+![](vx_images/2330000110957.png)
 
 Auto Copy 可以自定义附加的文本到需要拷贝的文本之前或之后，我用这个功能来附加来源信息及复制时间。效果如下：
 
