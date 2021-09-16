@@ -124,7 +124,7 @@ sort | uniq -c | sort -rn
 产生 `sshd[3019]: Connection closed by x.x.x.x port 39340 [preauth]` 日志的原因可能是<s>设置了 `PasswordAuthentication no`（并不是）</s>，当开启 `LogLevel DEBUG` 设置后完整的日志如下：
 
 ```
-sshd[3018]: Connection from x.x.x.x port 55018 on y.y.y.y port 22
+sshd[3018]: Connection from x.x.x.x port 55018 on y.y.y.y port 22 # 这条可以在 `journalctl -u sshd` 打印出来
 sshd[3019]: Connection closed by x.x.x.x port 39340 [preauth]
 ```
 
