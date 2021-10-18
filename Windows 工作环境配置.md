@@ -38,6 +38,10 @@ https://www.veracrypt.fr/en/Downloads.html
 
 https://zh.snipaste.com/
 
+### Duplicati
+
+https://www.duplicati.com/
+
 ## 开发工具
 
 ### CMD
@@ -53,7 +57,7 @@ https://zh.snipaste.com/
 ### PowerShell
 
 ```powershell
-Update-Help
+Update-Help -UICulture zh-CN -ErrorAction SilentlyContinue
 ```
 
 ### Python
