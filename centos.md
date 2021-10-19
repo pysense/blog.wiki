@@ -1,4 +1,6 @@
-- [CentOS 单用户模式与重置密码]
+- [[CentOS 单用户模式与重置密码]]
+- [[CentOS 防火墙 firewalld | firewalld]]
+- [[CentOS 防火墙 iptables | iptables]]
 
 ## 网络配置
 

@@ -1,6 +1,7 @@
 - [[auditd]]
 - [[centos]]
 - [[docker]]
+- [[firewalld]]
 - [[git]]
 - [[gollum]]
 - [[markdown]]
