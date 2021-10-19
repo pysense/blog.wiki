@@ -23,12 +23,6 @@ iwr get.scoop.sh | iex
 scoop bucket add extras
 ```
 
-
-
-```
- docker unlocker
-```
-
 ## 3. 应用
 
 ```
