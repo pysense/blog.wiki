@@ -9,6 +9,7 @@
 - [[pip]]
 - [[plantuml]]
 - [[pyenv]]
+- [[python]]
 - [[scoop]]
 - [[shadowsocks]]
 - [[ssh]]

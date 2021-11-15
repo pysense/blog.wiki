@@ -35,12 +35,14 @@ scoop install doublecmd meld putty winscp
 # 开发相关
 scoop install vscode fork
 scoop install thonny # Python 轻量 IDE，自带 Python 环境，提供图形界面包管理工具
+scoop install dbeaver # 通用数据库管理
+scoop install sqlitestudio # SQLite 管理
 
 # 安全相关
 scoop install nmap
 
 # 其他
-scoop install vcredist2008 anki
+scoop install vcredist2008 anki # anki 依赖 vcredist2008
 
 # 不一定需要
 scoop install sudo
@@ -54,7 +56,8 @@ z.lua # 快速路径切换工具，参考 https://github.com/skywind3000/z.lua/b
 
 # 被取代的
 scoop install python # 安装 thonny 即可
-scoop install msys2 # 安装 WSL2
+scoop install msys2 # 使用 WSL2 代替
+scoop install winsshterm # 使用 WinSCP+Putty 代替
 ```
 
 ## 4. 配置
