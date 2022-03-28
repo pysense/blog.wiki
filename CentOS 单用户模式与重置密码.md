@@ -33,7 +33,7 @@ passwd # 设置 root 密码
 查看系统是否启用 SELinux
 
 ```bash
-grep ^SELINUX= /etc/selinux/config
+grep -i "^\s*SELINUX=" /etc/selinux/config
 ```
 
 如果上面的结果不为 `disabled`，则需要执行以下命令，否则修改操作不会生效
@@ -45,6 +45,6 @@ touch /.autorelabel
 重启系统
 
 ```bash
-exit # 退回 RAM Disk 的环境才能执行重启
+exit # 先退回 RAM Disk 的环境才能执行重启
 reboot
 ```
