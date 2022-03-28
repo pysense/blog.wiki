@@ -7,7 +7,6 @@
 - [[obsidian]]
 - [[plantuml]]
 - [[pyenv]]
-- [[python]]
 - [[scoop]]
 - [[shadowsocks]]
 - [[ssh]]

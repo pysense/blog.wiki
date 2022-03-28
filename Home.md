@@ -11,7 +11,6 @@
 
 ## 应用
 
-- [[Docker|docker]]
 - [[Git|git]]
 - [[WSL|wsl]]
 
