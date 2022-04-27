@@ -10,5 +10,4 @@
 - [[tmux]]
 - [[ubuntu]]
 - [[vscode]]
-- [[windows]]
 - [[wsl]]

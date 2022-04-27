@@ -1,16 +1,17 @@
-## 安装 WSL
+## 1. 安装 WSL
 
 参考：
 
 - [Install WSL on Windows 10 | Microsoft Docs](https://docs.microsoft.com/en-us/windows/wsl/install-win10)
+- [安装 WSL | Microsoft Docs](https://docs.microsoft.com/zh-cn/windows/wsl/install)
 
 首先执行 `winver` 确认系统版本是否支持安装 WSL2，对于 x64 系统：版本号至少需要 1903 Build 18362 或以上，如果版本号为 2004 Build 20262 或以上可以直接选择自动安装。
 
-### 自动安装
+### 1.1. 自动安装
 
 执行命令：`wsl --install`
 
-### 手动安装
+### 1.2. 手动安装
 
 1）启用 WSL 功能
 
@@ -45,7 +46,7 @@ wsl --list --online # 查看可安装的系统列表
 wsl --install -d ubuntu # 安装 Ubuntu
 ```
 
-### WSL on VirtualBox
+### 1.3. WSL on VirtualBox
 
 在 VirtualBox 虚拟的系统上安装 WSL，需要满足以下条件：
 
@@ -80,19 +81,19 @@ VBoxManage setextradata global "VBoxInternal/NEM/UseRing0Runloop" 0
 
 > Cannot enable nested VT-x/AMD-V without nested-paging and unresricted guest execution!
 
-### 预装 WSL 的虚拟机
+### 1.4. 预装 WSL 的虚拟机
 
 微软提供预装 WSL 的 Win10 开发机，从这里下载：[下载 Windows 10 虚拟机](https://developer.microsoft.com/en-us/windows/downloads/virtual-machines/)
 
-## Tips
+## 2. Tips
 
-### 显示中文
+### 2.1. 显示中文
 
 ```bash
 sudo apt-get install language-pack-zh-hans
 ```
 
-### WSL 与 Windows 文件系统互访
+### 2.2. WSL 与 Windows 文件系统互访
 
 1）资源管理器访问 WSL 文件系统：`\\wsl$`
 

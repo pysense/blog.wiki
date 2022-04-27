@@ -3,18 +3,25 @@
 - https://scoop.sh/
 - https://github.com/lukesampson/scoop
 
-通过命令行管理软件的安装、更新和卸载。官方支持安装的软件大多为命令行工具，但可以通过添加源（bucket）来安装更多的软件，软件默认安装到 `%userprofile%\scoop` 目录下，安装时指定 `-g` 参数可以将软件安装到 `%ProgramData%\scoop` 目录下（全局）。
+Scoop 支持通过命令行管理软件的安装、更新和卸载。官方支持安装的软件大多为命令行工具，但可以通过添加源（bucket）来安装更多的软件，软件默认安装到 `%userprofile%\scoop` 目录下，安装时指定 `-g` 参数可以将软件安装到 `%ProgramData%\scoop` 目录下（全局）。
 
 ## 2. 安装
 
 安装前检查是否满足 [依赖](https://github.com/lukesampson/scoop#requirements)。
 
-打开 Powershell，执行以下命令安装 Scoop：
+1）普通账号安装 Scoop，打开 PowerShell 执行以下命令
 
 ```powershell
-Set-ExecutionPolicy RemoteSigned -scope CurrentUser
+Set-ExecutionPolicy RemoteSigned -scope CurrentUser -Force
 iwr get.scoop.sh | iex
 # 或者 iex (new-object net.webclient).downloadstring('https://get.scoop.sh')
+```
+
+2）管理员账号安装 Scoop
+
+```powershell
+iwr -useb get.scoop.sh -outfile 'install_scoop.ps1'
+.\install_scoop.ps1 -RunAsAdmin
 ```
 
 添加 Bucket，通过添加其他 bucket 以安装额外的软件，可用的 bucket 可以参考[这里](https://github.com/lukesampson/scoop#known-application-buckets)
