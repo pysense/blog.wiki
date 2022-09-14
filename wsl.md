@@ -98,3 +98,7 @@ sudo apt-get install language-pack-zh-hans
 1）资源管理器访问 WSL 文件系统：`\\wsl$`
 
 2）WSL 访问 Windows 文件系统（已自动挂载）：`ls /mnt/`
+
+### 2.3. WslRegisterDistribution failed with error: 0x80370102
+
+- https://www.thewindowsclub.com/error-0x80370102-the-virtual-machine-could-not-be-started
