@@ -7,7 +7,7 @@
 - [[shadowsocks]]
 - [[ssh]]
 - [[tmux]]
+- [[scoop]]
 - [[ubuntu]]
 - [[vscode]]
-- [[scoop]]
 - [[wsl]]
